@@ -134,7 +134,7 @@
 
         const recipient =
           emailLink?.getAttribute("href")?.replace(/^mailto:/i, "") ||
-          "you@example.com";
+          "shivajibiradar69@gmail.com";
         const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
         const body = encodeURIComponent(
           `Name: ${name}\nEmail: ${email}\n\n${message}`
