@@ -1,0 +1,16 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Logs & local environment
+*.log
+.env
+.env.local
+
+# Optional tooling directories
+node_modules/
+dist/

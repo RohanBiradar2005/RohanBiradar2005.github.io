@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rohan — Software Developer Portfolio. Building reliable web applications, developer tools, and open-source software." />
+  <title>Rohan | Developer Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Rohan Home">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>Rohan</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch to light theme"
+          title="Toggle color theme"
+        >
+          <span id="theme-icon" aria-hidden="true">☀</span>
+          <span id="theme-label">Light</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Open-Source Developer &amp; Builder</p>
+          <h1>Hi, I'm <span class="accent">Rohan</span>.</h1>
+          <p class="hero-subtitle">
+            I design and build clean web applications, backend services, and practical developer tools.
+            Focused on readable code, performance, and open-source collaboration.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+            <!-- Customize: Replace with your GitHub profile URL -->
+            <a class="btn btn-ghost" href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">
+              GitHub ↗
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Developer summary">
+          <div class="terminal-bar" aria-hidden="true">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-amber"></span>
+            <span class="dot dot-green"></span>
+            <span class="terminal-title">profile.json</span>
+          </div>
+          <pre class="code-block"><code>{
+  "name": "Rohan",
+  "role": "Software Developer",
+  "focus": [
+    "Web Applications",
+    "Backend &amp; APIs",
+    "Open Source Tooling"
+  ],
+  "openTo": "Collaborations &amp; OSS"
+}</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">About</p>
+          <h2>Building practical software in the open</h2>
+        </div>
+        <div class="about-grid">
+          <p>
+            I enjoy turning ideas into reliable, maintainable software—from responsive front-end interfaces
+            to structured backend services and automation scripts.
+          </p>
+          <p>
+            This portfolio is also an open-source template built with semantic HTML, modern CSS, and
+            vanilla JavaScript so it deploys effortlessly anywhere static files are hosted, including GitHub Pages.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Capabilities</p>
+          <h2>Core Stack &amp; Tooling</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="card">
+            <h3>Frontend</h3>
+            <p>Accessible layouts, responsive CSS Grid/Flexbox, and fast vanilla JavaScript experiences.</p>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Responsive UI</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Backend &amp; Data</h3>
+            <p>REST APIs, data validation, modular application architecture, and database modeling.</p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>Java</li>
+              <li>SQL</li>
+              <li>REST APIs</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Engineering &amp; OSS</h3>
+            <p>Version control workflows, automated CI checks, documentation, and issue triage.</p>
+            <ul class="tag-list">
+              <li>Git &amp; GitHub</li>
+              <li>GitHub Actions</li>
+              <li>Testing</li>
+              <li>Documentation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header projects-header">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2>Projects</h2>
+            <p class="section-note">
+              Replace these sample cards in <code>index.html</code> with your own repositories and live demos.
+            </p>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="web">Web</button>
+            <button class="filter-btn" type="button" data-filter="backend">Backend</button>
+            <button class="filter-btn" type="button" data-filter="tools">Tools</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card" data-category="web">
+            <div class="project-top">
+              <span class="badge">Web</span>
+              <!-- Customize: Update link to your repository -->
+              <a class="project-link" href="https://github.com/your-username/portfolio" target="_blank" rel="noopener noreferrer">
+                Source ↗
+              </a>
+            </div>
+            <h3>Developer Portfolio Template</h3>
+            <p>
+              Zero-dependency static portfolio built with semantic HTML, theme switching, project filters,
+              and automated GitHub Pages deployment.
+            </p>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>GitHub Pages</li>
+            </ul>
+          </article>
+
+          <article class="card project-card" data-category="backend">
+            <div class="project-top">
+              <span class="badge">Backend</span>
+              <!-- Customize: Update link to your real project -->
+              <a class="project-link" href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">
+                Source ↗
+              </a>
+            </div>
+            <h3>Sample Project: API Service</h3>
+            <p>
+              Placeholder for your backend or full-stack project. Describe the problem it solves,
+              key technical choices, and measurable impact.
+            </p>
+            <ul class="tag-list">
+              <li>Java / Python</li>
+              <li>REST API</li>
+              <li>SQL</li>
+            </ul>
+          </article>
+
+          <article class="card project-card" data-category="tools">
+            <div class="project-top">
+              <span class="badge">Tools</span>
+              <!-- Customize: Update link to your real project -->
+              <a class="project-link" href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">
+                Source ↗
+              </a>
+            </div>
+            <h3>Sample Project: CLI / ML Utility</h3>
+            <p>
+              Placeholder for a command-line utility, automation script, or data/ML project you maintain.
+            </p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>CLI</li>
+              <li>Automation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let's connect</h2>
+          <p class="contact-lead">
+            Have an open-source idea, collaboration, or engineering role in mind? Send a message or reach out directly.
+          </p>
+          <div class="contact-meta">
+            <!-- Customize: Replace you@example.com with your actual email -->
+            <p>
+              Email:
+              <a id="contact-email-link" href="mailto:you@example.com">you@example.com</a>
+              <button id="copy-email-btn" class="btn-inline" type="button">Copy</button>
+            </p>
+            <p>
+              GitHub:
+              <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">github.com/your-username</a>
+            </p>
+          </div>
+        </div>
+
+        <form id="contact-form" class="card contact-form" novalidate>
+          <div class="form-field">
+            <label for="sender-name">Name</label>
+            <input id="sender-name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-field">
+            <label for="sender-email">Email</label>
+            <input id="sender-email" name="email" type="email" placeholder="you@domain.com" required />
+          </div>
+          <div class="form-field">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="4" placeholder="Tell me about your project or inquiry..." required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Open Email Draft</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Rohan. Released under the <a href="LICENSE">MIT License</a>.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
